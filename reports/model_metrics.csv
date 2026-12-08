@@ -1,0 +1,5 @@
+Metric,Value
+Fuel MAE,1.0315329777777777
+Fuel RMSE,1.2741598772125777
+Fuel R2 Score,0.7675649636958928
+Driving Classification Accuracy,0.96
